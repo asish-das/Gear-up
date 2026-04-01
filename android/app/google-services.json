@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "235633280805",
+    "project_id": "gear-up-5b23b",
+    "storage_bucket": "gear-up-5b23b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:235633280805:android:e48a2aeb1257326c38bccc",
+        "android_client_info": {
+          "package_name": "com.example.gear_up"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5YRDTl8pbvCibj4QleHnurLvqnSW1ylw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
